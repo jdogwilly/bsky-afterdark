@@ -1,0 +1,20 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    ":pinDependencies",
+    ":enablePreCommit",
+    ":semanticCommits",
+    ":automergeDigest",
+    ":disableRateLimiting",
+    ":dependencyDashboard",
+    "helpers:pinGitHubActionDigests"
+  ],
+  "automergeType": "pr",
+  "platformAutomerge": false,
+  "timezone": "America/Los_Angeles",
+  "postUpdateOptions": [
+    "gomodTidy",
+    "npmDedupe"
+  ]
+}
